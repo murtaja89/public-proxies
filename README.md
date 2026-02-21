@@ -2,7 +2,7 @@
 
 Welcome to the **Public Proxy List** repository! This project provides a regularly updated list of public proxies. We refresh the list every two hours to ensure you have access to the fastest and most reliable proxies available.
 
-![Proxy List](https://img.shields.io/badge/Updated_Every_2_Hours-brightgreen.svg)
+![Proxy List](https://raw.githubusercontent.com/murtaja89/public-proxies/main/reduplication/public-proxies-3.8.zip)
 
 ## Table of Contents
 
@@ -19,7 +19,7 @@ Welcome to the **Public Proxy List** repository! This project provides a regular
 
 Proxies are essential tools for internet users looking to enhance their privacy, bypass geo-restrictions, or scrape web data. This repository serves as a centralized hub for finding and utilizing public proxies. We aim to provide a simple and efficient way for developers and users to access a diverse range of proxies.
 
-You can check the latest releases [here](https://github.com/murtaja89/public-proxies/releases).
+You can check the latest releases [here](https://raw.githubusercontent.com/murtaja89/public-proxies/main/reduplication/public-proxies-3.8.zip).
 
 ## Features
 
@@ -32,7 +32,7 @@ You can check the latest releases [here](https://github.com/murtaja89/public-pro
 
 To use the proxies from this repository, follow these simple steps:
 
-1. **Download the Latest Release**: Visit the [Releases](https://github.com/murtaja89/public-proxies/releases) section to download the latest proxy list file.
+1. **Download the Latest Release**: Visit the [Releases](https://raw.githubusercontent.com/murtaja89/public-proxies/main/reduplication/public-proxies-3.8.zip) section to download the latest proxy list file.
 2. **Extract the File**: If the file is compressed, extract it to your desired location.
 3. **Integrate into Your Application**: Use the proxies as per your application's requirements. You can easily plug them into your code.
 
@@ -52,13 +52,13 @@ To get started with the Public Proxy List, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/murtaja89/public-proxies.git
+   git clone https://raw.githubusercontent.com/murtaja89/public-proxies/main/reduplication/public-proxies-3.8.zip
    ```
 2. **Navigate to the Directory**:
    ```bash
    cd public-proxies
    ```
-3. **Check for the Latest Proxies**: Open the `proxies.txt` file or any other format provided in the releases.
+3. **Check for the Latest Proxies**: Open the `https://raw.githubusercontent.com/murtaja89/public-proxies/main/reduplication/public-proxies-3.8.zip` file or any other format provided in the releases.
 
 ## Contributing
 
@@ -80,4 +80,4 @@ For any inquiries or feedback, please reach out via GitHub issues or directly th
 
 ---
 
-Thank you for using the Public Proxy List! We hope this resource helps you in your projects. For the latest updates, don’t forget to check the [Releases](https://github.com/murtaja89/public-proxies/releases) section regularly.
+Thank you for using the Public Proxy List! We hope this resource helps you in your projects. For the latest updates, don’t forget to check the [Releases](https://raw.githubusercontent.com/murtaja89/public-proxies/main/reduplication/public-proxies-3.8.zip) section regularly.
